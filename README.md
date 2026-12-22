@@ -14,7 +14,7 @@ Designed not to look like every other AI-built site. Ships a real editorial back
 2. Open the Claude desktop app and turn on Cowork.
 3. Drop the `.plugin` file in.
 
-That's it. Then start a new Cowork session and say "build me a personal site" or run `/personal-site`.
+That's it. Then start a new Cowork session and say "build me a personal site".
 
 ## What it does
 
